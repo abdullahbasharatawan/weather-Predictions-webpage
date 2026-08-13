@@ -60,3 +60,5 @@ Through this project, I practiced:
 ## 🎯 Project Purpose
 
 This project was created as a **frontend practice project** to strengthen my HTML, CSS, and JavaScript skills and to understand how APIs are integrated into real-world web applications.
+
+**Made with love by Abdullah Basharat....**
